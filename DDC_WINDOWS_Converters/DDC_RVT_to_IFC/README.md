@@ -89,7 +89,8 @@ cli\RVTconverter.exe "C:\Projects\House\Family House.rvt" --ifc --ifc-units mm -
 **Which Revit versions are supported?** Files saved with Revit 2016 to 2027 (validated on 2019 to 2027).
 
 **Is it free?** Yes, for non-commercial use: learning, research, teaching and personal projects.
-Using it in paid work, for clients, or inside a company product needs a commercial licence —
+Companies may also use it commercially for free for up to 10 conversions per calendar month per organisation.
+More conversions, or use inside a product or service offered to others, need a commercial licence —
 write to [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io). Full terms: [EULA](../../EULA.md).
 
 ![About window with version and licence](../../docs/images/rvt-to-ifc-about.png)
