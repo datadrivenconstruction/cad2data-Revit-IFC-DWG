@@ -1,6 +1,6 @@
 # DataDrivenConstruction End-User Licence Agreement (EULA)
 
-Version 1.0, effective 2026-10-20. This English version is the binding version. Translations are
+Version 1.1, effective 2026-12-02. This English version is the binding version. Translations are
 provided for convenience; if they differ, the English version prevails.
 
 Applies to the DDC converter and tool binaries. It does not apply to `ddc-tools`, the n8n workflows,
@@ -9,8 +9,11 @@ under the [MIT License](LICENSE).
 
 ## In short
 
-- The DDC converters are **free for non-commercial use only**.
-- **Commercial use requires a licence on request**: <info@datadrivenconstruction.io>.
+- The DDC converters are **free for non-commercial use**.
+- **Commercial use is free for up to 10 conversions per calendar month per organisation**
+  (Free Commercial Allowance, section 3.2(a)). It does not cover integration into a product,
+  pipeline or service offered to others.
+- **Any other commercial use requires a commercial licence** on request: <info@datadrivenconstruction.io>.
 - `ddc-tools` stays MIT (open source), including for commercial use. The converters it calls do not.
 
 ## 1. Licensor
@@ -44,16 +47,39 @@ study by students and instructors, and evaluation by non-profit organisations, i
 payment, revenue or business purpose. If a use fits 2.3, it is commercial use even if no fee is
 charged for it. If you are unsure, write to us before you use the Software.
 
+2.5 **Conversion** means one run of any DDC converter or tool that processes one input file and
+produces output, regardless of the number of output files or formats. Each input file in a batch
+counts as one Conversion; processing the same file again counts again. A run that ends with an
+error and produces no usable output does not count.
+
+2.6 **Organisation** means the business, self-employed professional, public authority or other
+organisation on whose behalf the Software is used (2.3(a)), together with all entities that
+control it, are controlled by it or are under common control with it. All Conversions by its
+employees, contractors, devices and installations, across all DDC converters, are counted together.
+
 ## 3. Licence grant
 
 3.1 Non-commercial use. Subject to this EULA, we grant you a free of charge, non-exclusive,
 non-transferable, non-sublicensable, worldwide licence to install and use the Software on your own
 devices for non-commercial use.
 
-3.2 Commercial use. Commercial use is not covered by 3.1. It requires a separate commercial licence
-from us, which you can request at info@datadrivenconstruction.io. Scope, term and price are set in
-the order or quote. A Paid licence (section 5) permits commercial use only to the extent its order
-or quote says so.
+3.2 Commercial use.
+(a) Free Commercial Allowance. Subject to this EULA, we grant each Organisation a free of charge,
+non-exclusive, non-transferable, non-sublicensable licence to use the Software for commercial use
+of up to ten (10) Conversions per calendar month in total. Unused Conversions do not carry over to
+later months. The Free Commercial Allowance does not cover use under 2.3(d), that is, use as part
+of, or to deliver, a product, service, pipeline or software-as-a-service offering made available
+to others, including importing results into software that the Organisation provides to its
+customers.
+(b) Commercial licence. Any other commercial use, in particular more than ten (10) Conversions per
+calendar month or use under 2.3(d), requires a separate commercial licence from us, which you can
+request at info@datadrivenconstruction.io. Scope, term and price are set in the order or quote.
+A Paid licence (section 5) permits commercial use only to the extent its order or quote says so.
+(c) You must not split use among persons, devices, accounts or affiliated entities to avoid the
+limit in (a). On our reasonable written request, the Organisation will confirm in writing that its
+use stays within (a).
+(d) We may change or end the Free Commercial Allowance for new versions of the Software (13.4).
+Changes do not affect a commercial licence already granted under (b).
 
 3.3 Output files you create with the Software (spreadsheets, DXF, SVG, IFC and other results)
 belong to you; we claim no rights in them. The restriction in 3.1 and 3.2 concerns the use of the
@@ -84,7 +110,8 @@ process the files you convert.
 
 ## 5. Editions: Community and Paid
 
-5.1 Community (free, non-commercial): all conversion functions, fully functional, works offline,
+5.1 Community (free; for non-commercial use under 3.1 and for the Free Commercial Allowance under
+3.2(a)): all conversion functions, fully functional, works offline,
 no limits on files or rows, no watermarks and no changes to your data. After every third accepted
 conversion the Software opens an information/advertising page of the Licensor in your browser.
 
@@ -170,7 +197,8 @@ You will comply with applicable export-control and sanctions laws. See
 ## 12. Term and termination
 
 This EULA applies while you use the Software. Your rights end automatically if you materially
-breach it (including by commercial use without a commercial licence); you must then stop using the
+breach it (including by commercial use beyond the Free Commercial Allowance in 3.2(a) without a
+commercial licence); you must then stop using the
 Software and delete it. Sections 3.3, 4, 8, 10 and 13 survive.
 
 ## 13. Governing law, consumers, miscellaneous
@@ -189,7 +217,8 @@ board.
 
 13.4 Should any provision be invalid, the remaining provisions stay effective (the invalid provision
 is replaced by a valid one closest in economic effect). Changes to this EULA apply to new versions
-of the Software.
+of the Software. Version 1.1 only extends your rights (Free Commercial Allowance, 3.2(a)); you may
+rely on it for all versions of the Software previously published under Version 1.0.
 
 13.5 You may not assign this EULA without our written consent. We may assign it to a successor
 entity of the Licensor.

@@ -304,7 +304,7 @@ de modèles confidentiels.
 - **Workflows, notebooks, scripts, instructions IA, documentation et `ddc-tools`** — [licence MIT](LICENSE).
   Open source, usage commercial autorisé.
 - **Convertisseurs DDC** (paquets binaires sur les Releases et dans `DDC_WINDOWS_Converters/` / `DDC_LINUX_Converters/`) —
-  logiciel propriétaire, **gratuit pour un usage non commercial uniquement**. **Un usage commercial nécessite une licence sur demande :**
+  logiciel propriétaire, **gratuit pour un usage non commercial**. **Un usage commercial est gratuit pour jusqu'à 10 conversions par mois calendaire et par organisation** (Free Commercial Allowance, [EULA](EULA.md) 3.2(a)) ; il ne couvre pas l'intégration dans un produit, un pipeline ou un service proposé à des tiers. **Tout autre usage commercial nécessite une licence sur demande :**
   [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io). Conditions : [EULA](EULA.md),
   [LICENSE-PROPRIETARY](LICENSE-PROPRIETARY) et [NOTICE](NOTICE). Les composants open source tiers
   et leurs licences sont listés dans `licenses/` à l'intérieur de chaque paquet.
@@ -318,6 +318,7 @@ sont également couvertes.
 **Usage non commercial** désigne l'apprentissage personnel et les loisirs, la recherche universitaire, l'enseignement et l'étude par
 des étudiants et des enseignants, et l'évaluation par des organisations à but non lucratif, dans chaque cas sans paiement, revenu
 ni but commercial.
+**Conversion** désigne un fichier d'entrée traité par tout convertisseur DDC, quel que soit le nombre de fichiers de sortie produits ; toutes les conversions d'une organisation et de ses filiales, sur tous les appareils et avec tous les convertisseurs, se cumulent.
 
 Signalement de failles de sécurité : voir [SECURITY.md](SECURITY.md). Brevets, marques et contrôle des exportations :
 [PATENTS.md](PATENTS.md), [TRADEMARK.md](TRADEMARK.md), [EXPORT-COMPLIANCE.md](EXPORT-COMPLIANCE.md).

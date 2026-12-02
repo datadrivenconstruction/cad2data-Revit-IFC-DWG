@@ -6,7 +6,8 @@ Reads IFC2x3 / IFC4 (STEP and IFCZIP) and writes `Name.xlsx` and
 Everything needed is in the package; nothing else has to be installed.
 Licence: DDC EULA, <https://datadrivenconstruction.io/term-of-use-and-eula/>; third-party notices in the `licenses` folder of the package.
 
-> **Licence: free for non-commercial use only.** Commercial use of the DDC converters requires a licence on
+> **Licence: free for non-commercial use, and for commercial use of up to 10 conversions per calendar month per organisation**
+> (not for integration into a product or service offered to others). Any other commercial use of the DDC converters requires a licence on
 > request: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io). Commercial use means use by or
 > for a business or organisation, in paid work or services (including processing files for clients), in
 > revenue-generating projects, or inside a product, service or SaaS offered to others. Personal learning,

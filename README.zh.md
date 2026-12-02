@@ -303,7 +303,7 @@ Excel 和 Power BI 是 Microsoft Corporation 的商标，此处仅用于说明�
 - **工作流、Notebook、脚本、AI 说明、文档和 `ddc-tools`** — [MIT 许可证](LICENSE)。
   开源，允许商业使用。
 - **DDC 转换器**（Releases 以及 `DDC_WINDOWS_Converters/` / `DDC_LINUX_Converters/` 中的二进制软件包）—
-  专有软件，**仅限非商业用途免费使用。商业使用需按需申请许可证：**
+  专有软件，**非商业用途免费使用**。**商业使用每个组织每个日历月最多 10 次转换免费**（Free Commercial Allowance，[EULA](EULA.md) 3.2(a)）；不包括将其集成到提供给他人的产品、流水线或服务中。**其他商业使用需按需申请许可证：**
   [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io)。条款：[EULA](EULA.md)、
   [LICENSE-PROPRIETARY](LICENSE-PROPRIETARY) 和 [NOTICE](NOTICE)。第三方开源组件
   及其许可证列于每个软件包内的 `licenses/` 中。
@@ -317,6 +317,7 @@ Excel 和 Power BI 是 Microsoft Corporation 的商标，此处仅用于说明�
 **非商业使用**是指个人学习和业余爱好使用、学术研究、学生和教师的教学与学习，
 以及非营利组织的评估，且均不涉及付款、收入
 或商业目的。
+**转换**是指由任一 DDC 转换器处理的一个输入文件，无论其生成多少个输出文件；一个组织及其关联方在所有设备和所有转换器上的全部转换合并计算。
 
 安全报告：见 [SECURITY.md](SECURITY.md)。专利、商标和出口管制：
 [PATENTS.md](PATENTS.md)、[TRADEMARK.md](TRADEMARK.md)、[EXPORT-COMPLIANCE.md](EXPORT-COMPLIANCE.md)。

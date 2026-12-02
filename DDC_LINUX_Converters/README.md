@@ -12,7 +12,8 @@ Linux (.deb) packages for DataDrivenConstruction CWICR semantic search and suppo
 > The build / installation scripts and Markdown documentation in this folder are
 > MIT-licensed under the [root LICENSE](../LICENSE).
 
-> **Licence: free for non-commercial use only.** Commercial use of the DDC converters requires a licence on
+> **Licence: free for non-commercial use, and for commercial use of up to 10 conversions per calendar month per organisation**
+> (not for integration into a product or service offered to others). Any other commercial use of the DDC converters requires a licence on
 > request: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io). Commercial use means use by or
 > for a business or organisation, in paid work or services (including processing files for clients), in
 > revenue-generating projects, or inside a product, service or SaaS offered to others. Personal learning,
@@ -46,7 +47,7 @@ tar xzf ifc2excel-2.0.1-linux-x64.tar.gz
 - **Verify:** `sha256sum -c SHA256SUMS-linux-macos.txt` (macOS: `shasum -a 256 -c`). The file is signed with keyless
   cosign (`SHA256SUMS-linux-macos.txt.cosign.bundle`); build provenance is attested by the public workflow in
   [ddc-release-builds](https://github.com/datadrivenconstruction/ddc-release-builds).
-- Licence: free for non-commercial use only, see the notice above and the EULA included in each package.
+- Licence: free for non-commercial use and for commercial use of up to 10 conversions per calendar month per organisation, see the notice above and the EULA included in each package.
 
 ### Open-source components, sources and replacing libraries
 
@@ -237,4 +238,4 @@ sudo apt install ddc-cwicr-en  # Install at least one language
 
 ## License
 
-Documentation and scripts: MIT, see [LICENSE](../LICENSE). DDC binaries: proprietary, free for non-commercial use only; commercial use requires a licence on request (info@datadrivenconstruction.io), see [EULA](../EULA.md).
+Documentation and scripts: MIT, see [LICENSE](../LICENSE). DDC binaries: proprietary, free for non-commercial use and for commercial use of up to 10 conversions per calendar month per organisation; other commercial use requires a licence on request (info@datadrivenconstruction.io), see [EULA](../EULA.md).

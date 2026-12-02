@@ -15,8 +15,8 @@ XLSX, CSV, JSONL, SQLite or JSON). Your data stays on your machine: no upload, n
 
 Python 3.9+, dependencies: `openpyxl` and `PyYAML` (both permissive licences). MIT licence (open source, commercial use allowed), see the
 [repository licence](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG/blob/main/LICENSE) for the scope.
-The MIT licence covers `ddc-tools` only. The DDC converters it calls are proprietary: free for non-commercial use only,
-commercial use requires a licence on request (info@datadrivenconstruction.io), see the
+The MIT licence covers `ddc-tools` only. The DDC converters it calls are proprietary: free for non-commercial use and for commercial use of up to
+10 conversions per calendar month per organisation; other commercial use requires a licence on request (info@datadrivenconstruction.io), see the
 [EULA](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG/blob/main/EULA.md).
 
 ## Install

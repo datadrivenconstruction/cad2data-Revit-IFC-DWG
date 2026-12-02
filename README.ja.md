@@ -305,7 +305,7 @@ Excel と Power BI は Microsoft Corporation の商標であり、ファイル�
 - **ワークフロー、ノートブック、スクリプト、AI 向け指示、ドキュメント、`ddc-tools`** — [MIT License](LICENSE)。
   オープンソースで、商用利用も可能です。
 - **DDC コンバーター**（Releases および `DDC_WINDOWS_Converters/` / `DDC_LINUX_Converters/` のバイナリパッケージ）—
-  プロプライエタリソフトウェアで、**非商用利用に限り無料**です。**商用利用にはご依頼に応じたライセンスが必要です：**
+  プロプライエタリソフトウェアで、**非商用利用は無料**です。**商用利用は、組織ごとに暦月あたり10回までの変換が無料**です（Free Commercial Allowance、[EULA](EULA.md) 3.2(a)）。他者に提供される製品、パイプライン、サービスへの組み込みは対象外です。**それ以外の商用利用にはご依頼に応じたライセンスが必要です：**
   [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io)。条項：[EULA](EULA.md)、
   [LICENSE-PROPRIETARY](LICENSE-PROPRIETARY)、[NOTICE](NOTICE)。サードパーティのオープンソースコンポーネント
   とそのライセンスは、各パッケージ内の `licenses/` に記載されています。
@@ -317,6 +317,7 @@ Excel と Power BI は Microsoft Corporation の商標であり、ファイル�
 再配布、OEM、SaaS への統合も含まれます。
 **非商用利用**とは、個人の学習や趣味での利用、学術研究、学生と教員による教育と学習、
 非営利団体による評価を指し、いずれも対価、収益、事業目的を伴わないものです。
+**変換**とは、いずれかの DDC コンバーターで処理される入力ファイル1つを指し、生成される出力ファイルの数は問いません。組織およびその関連会社のすべての変換は、すべてのデバイスおよびコンバーターにわたって合算されます。
 
 セキュリティ報告：[SECURITY.md](SECURITY.md) を参照してください。特許、商標、輸出管理：
 [PATENTS.md](PATENTS.md)、[TRADEMARK.md](TRADEMARK.md)、[EXPORT-COMPLIANCE.md](EXPORT-COMPLIANCE.md)。
