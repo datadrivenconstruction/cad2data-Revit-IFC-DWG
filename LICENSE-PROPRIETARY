@@ -1,9 +1,10 @@
 DataDrivenConstruction Proprietary Software License
-Version 1.1 - Effective 2026-10-20
+Version 1.2 - Effective 2026-12-28
 
 Copyright (c) 2022-2026 Artem Boiko / DataDrivenConstruction.io
-Licensor operates as a registered small business (Kleingewerbe /
-Einzelunternehmen) under German law.
+Licensor: DataDrivenConstruction UG (haftungsbeschränkt),
+Amtsgericht Mannheim, HRB 761078, exclusive licensee of the
+author.
 
 ================================================================
 1. SCOPE
@@ -157,8 +158,11 @@ UNAFFECTED WHERE APPLICABLE.
 
 7.3 Any further liability for slight negligence is excluded.
 
-7.4 The above limitations apply equally to Licensor's vicarious
-    agents and employees.
+7.4 To the extent that Licensor's liability is excluded or limited,
+    this also applies in favour of its legal representatives,
+    shareholders, employees and vicarious agents, and of the
+    authors and licensors of the Binary Software. Liability that
+    cannot be limited by law remains unaffected.
 
 ================================================================
 8. GOVERNING LAW AND JURISDICTION
@@ -181,10 +185,7 @@ UNAFFECTED WHERE APPLICABLE.
 
 Licensee may not assign this License without Licensor's prior
 written consent. Licensor may assign this License to any
-successor entity, including a German Unternehmergesellschaft
-(haftungsbeschränkt) (UG) or Gesellschaft mit beschränkter
-Haftung (GmbH) formed by the individual Artem Boiko, and
-Licensee consents in advance to such assignment.
+affiliated or successor entity, and Licensee consents in advance to such assignment.
 
 ================================================================
 10. MISCELLANEOUS

@@ -3,8 +3,7 @@ DRAFT — requires review by a lawyer in your jurisdiction
 PRIVACY NOTE — DataDrivenConstruction licence check (version 2026-10-15)
 This English version is binding; translations are for convenience.
 
-Controller (Art. 4(7) GDPR): Artem Boiko, sole proprietor, trading as
-DataDrivenConstruction, Kraichgaustraße 3, 76676 Graben-Neudorf, Germany,
+Controller (Art. 4(7) GDPR): DataDrivenConstruction UG (haftungsbeschränkt), Kraichgaustraße 3, 76676 Graben-Neudorf, Germany,
 info@datadrivenconstruction.io, +49 (0) 15258901584.
 
 What is NOT sent: your drawings, models, spreadsheets, file names, paths,

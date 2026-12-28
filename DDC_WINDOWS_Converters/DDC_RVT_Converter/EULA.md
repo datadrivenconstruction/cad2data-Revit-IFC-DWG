@@ -1,6 +1,6 @@
 ﻿# DataDrivenConstruction End-User Licence Agreement (EULA)
 
-Version 1.0, effective 2026-10-20. This English version is the binding version. Translations are
+Version 1.1, effective 2026-12-28. This English version is the binding version. Translations are
 provided for convenience; if they differ, the English version prevails.
 
 Applies to the DDC converter and tool binaries. It does not apply to `ddc-tools`, the n8n workflows,
@@ -15,8 +15,11 @@ under the [MIT License](LICENSE).
 
 ## 1. Licensor
 
-Artem Boiko, sole proprietor (Einzelunternehmen), trading as DataDrivenConstruction,
+DataDrivenConstruction UG (haftungsbeschränkt),
 Kraichgaustraße 3, 76676 Graben-Neudorf, Germany.
+Register: Amtsgericht Mannheim, HRB 761078. Managing director: Artem Boiko.
+The author and copyright holder is Artem Boiko; the Licensor holds the exclusive licence.
+Licences granted before 28 December 2026 remain agreements with Artem Boiko, sole proprietor.
 E-mail: info@datadrivenconstruction.io. Web: https://datadrivenconstruction.io
 ("Licensor", "we").
 
@@ -157,7 +160,9 @@ of the contract possible and on which you may regularly rely), and then limited 
 typical and foreseeable for this type of contract. Any further liability for slight negligence is
 excluded.
 
-10.4 The limits above also apply to the Licensor's vicarious agents. Mandatory statutory liability
+10.4 To the extent that the Licensor's liability is excluded or limited, this also applies in favour
+of its legal representatives, shareholders, employees and vicarious agents, and of the authors and
+licensors of the Software. Unlimited liability under 10.1 remains unaffected. Mandatory statutory liability
 remains unaffected.
 
 10.5 You remain responsible for regular backups of your data.
